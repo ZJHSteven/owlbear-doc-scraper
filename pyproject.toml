@@ -1,0 +1,10 @@
+[project]
+name = "owlbear-doc-scraper"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+	"lxml>=5.3",
+	"cssselect>=1.3",
+]
